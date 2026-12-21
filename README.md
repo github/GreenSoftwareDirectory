@@ -85,6 +85,7 @@ Do you know of an incredible green software repository that we missed? Let us kn
 - [AI Wattch](https://github.com/AIWattch/browser-extension): AI Wattch is a Chrome browser extension that estimates the carbon emissions of your ChatGPT conversations in real time.
 - [EnergiBridge](https://github.com/tdurieux/EnergiBridge): A cross-platform tool designed to measure the energy consumption of software across various operating systems and hardware architectures. It simplifies the process of gathering energy data, aiding developers in creating more sustainable software solutions.
 - [TCS Estimator](https://github.com/ScottLogic/sl-tech-carbon-estimator): Mapping an organization’s technology emissions using the Tech Carbon Standard structure.
+- [EcoCompute MLCube](https://github.com/hongping-zh/ecocompute-mlcube): An open-source MLCube container that measures the energy of LLM inference with direct NVML GPU-package power sampling — per token, per GPU × model × precision configuration — and validates every report against a published measurement protocol. It ships with a public dataset of 360+ measured configurations across four GPU architecture generations (Turing, Ampere, Ada, Blackwell) and a 30-second CPU demo / free Colab T4 notebook for contributors without a local GPU.
 
 ## Carbon Efficiency
 > Start making changes to your software and architecture to use less energy and emit less carbon.
